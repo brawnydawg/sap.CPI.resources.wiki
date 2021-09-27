@@ -22,6 +22,7 @@ If you [create a new trial account on the SAP Cloud Platform](https://cockpit.ha
 ![](https://blogs.sap.com/wp-content/uploads/2020/08/entitlements.gif)
 
 /sap.CPI.resources/blob/main/img/OCN-unsubscribe.gif
+/wiki/SAP-Cloud-Platform-Integration-Suite-Trial-is-Now-Available!
 
 You can then follow the steps mentioned in this tutorial – [Onboard to SAP Integration Suite Trial](https://developers.sap.com/mission.cp-starter-integration-cpi.html) – and get started with SAP Cloud Platform Integration Suite. In the coming days, we will also provide you with hands-on tutorials where you can use multiple Integration Suite capabilities on trial to achieve a simple use case that will give you an idea of the different capabilities of Integration Suite.
 
