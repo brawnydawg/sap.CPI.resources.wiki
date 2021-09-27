@@ -1,6 +1,6 @@
-<div class="ds-user ds-blog-post__author">[Gautham Krishna](https://people.sap.com/gautham.krishna "Gautham Krishna")</div>
+[Gautham Krishna](https://people.sap.com/gautham.krishna "Gautham Krishna")
 
-<div class="ds-blog-post__meta-info"><span class="ds-blog-post__date">August 7, 2020</span> <span class="ds-blog-post__read-duration">2 minute read</span></div>
+August 7, 2020
 
 SAP Cloud Platform Integration Suite is our recommended integration platform as a service for your enterprise-wide integration needs. It features all the capabilities that you need for your digital transformation journey. In our endeavor to provide the best integration platform in the market today, we have taken a significant step and launched a new trial offering for SAP Cloud Platform Integration Suite.
 
