@@ -19,7 +19,7 @@ The SAP Cloud Platform Integration Suite trial offers a wide range of capabiliti
 
 If you [create a new trial account on the SAP Cloud Platform](https://cockpit.hanatrial.ondemand.com/cockpit#/home/trial), you will see the Integration Suite service available in your subscriptions. If you have an existing trial account, depending on your subaccount model, you might have to configure the entitlements of your subaccount so that **Integration Suite** is visible in your subscriptions. You can do that from the **Entitlements** section of the cockpit. Here’s a quick demo of the same.
 
-![](../img/entitlements.gif)
+![](https://github.com/brawnydawg/sap.CPI.resources/blob/main/img/entitlements.gif)
 
 You can then follow the steps mentioned in this tutorial – [Onboard to SAP Integration Suite Trial](https://developers.sap.com/mission.cp-starter-integration-cpi.html) – and get started with SAP Cloud Platform Integration Suite. In the coming days, we will also provide you with hands-on tutorials where you can use multiple Integration Suite capabilities on trial to achieve a simple use case that will give you an idea of the different capabilities of Integration Suite.
 
