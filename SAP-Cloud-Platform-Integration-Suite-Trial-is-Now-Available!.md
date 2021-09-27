@@ -25,7 +25,7 @@ You can then follow the steps mentioned in this tutorial – [Onboard to SAP Int
 
 **<u>NOTE:</u>** If you are having issues accessing Open Connectors capability after activating it, please send an email to [cpitrialfeedback@sap.com](mailto:cpitrialfeedback@sap.com) with your P-user or S-user ID. <span style="text-decoration: underline">**Also, please ensure that you unsubscribe from the standalone Open Connectors trial before you activate it in the Integration Suite. Otherwise, the activation of Open Connectors capability will fail. **</span>
 
-![](https://blogs.sap.com/wp-content/uploads/2020/08/OCN-unsubscribe.gif)
+![](https://github.com/brawnydawg/sap.CPI.resources/blob/main/img/OCN-unsubscribe.gif)
 
 You can find out your S-user using the instructions in this link: [https://community.sap.com/resources/registration-and-profile](https://community.sap.com/resources/registration-and-profile)
 
