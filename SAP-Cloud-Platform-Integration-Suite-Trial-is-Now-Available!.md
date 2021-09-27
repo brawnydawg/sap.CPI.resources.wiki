@@ -2,7 +2,7 @@
 
 August 7, 2020
 
-Permalink[Original Blog](https://blogs.sap.com/2020/08/07/sap-cloud-platform-integration-suite-trial-is-now-available/)
+Permalink to [Original Blog](https://blogs.sap.com/2020/08/07/sap-cloud-platform-integration-suite-trial-is-now-available/)
 
 SAP Cloud Platform Integration Suite is our recommended integration platform as a service for your enterprise-wide integration needs. It features all the capabilities that you need for your digital transformation journey. In our endeavor to provide the best integration platform in the market today, we have taken a significant step and launched a new trial offering for SAP Cloud Platform Integration Suite.
 
