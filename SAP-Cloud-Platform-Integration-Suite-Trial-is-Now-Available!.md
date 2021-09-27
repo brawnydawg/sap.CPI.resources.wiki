@@ -21,6 +21,8 @@ If you [create a new trial account on the SAP Cloud Platform](https://cockpit.ha
 
 ![](https://blogs.sap.com/wp-content/uploads/2020/08/entitlements.gif)
 
+/sap.CPI.resources/blob/main/img/OCN-unsubscribe.gif
+
 You can then follow the steps mentioned in this tutorial – [Onboard to SAP Integration Suite Trial](https://developers.sap.com/mission.cp-starter-integration-cpi.html) – and get started with SAP Cloud Platform Integration Suite. In the coming days, we will also provide you with hands-on tutorials where you can use multiple Integration Suite capabilities on trial to achieve a simple use case that will give you an idea of the different capabilities of Integration Suite.
 
 **<u>NOTE:</u>** If you are having issues accessing Open Connectors capability after activating it, please send an email to [cpitrialfeedback@sap.com](mailto:cpitrialfeedback@sap.com) with your P-user or S-user ID. <span style="text-decoration: underline">**Also, please ensure that you unsubscribe from the standalone Open Connectors trial before you activate it in the Integration Suite. Otherwise, the activation of Open Connectors capability will fail. **</span>
