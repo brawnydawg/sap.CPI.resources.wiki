@@ -1,20 +1,16 @@
-
+# SAP Integration Architect Manager
 
 ## Job Description
 
-
-
-**SAP Integration Architect Manager**
-
-**We are:**
+### We are:
 
 Accenture’s SAP practice, and we bring the New to life using design thinking, agile development methodologies, and the latest smart tech like IoT, automation, and AI. We even built myConcerto, a mix of SAP and Accenture that helps lead our clients to big wins. Ready to learn as much as you can? We train our people on "new" SAP like SAP Leonardo, S/4HANA and Cloud, and we offer classes and support through our 50,000+ member community. It’s also nice to know our hard work doesn’t go unrecognized. We’ve got over 70 SAP awards—more than any other partner—and we’re the leading business partner for SAP SuccessFactors, SAP Ariba, SAP Hybris, SAP FieldGlass, SAP Concur, and more. [Visit us here to find out more about Accenture's SAP practice.](https://www.accenture.com/ca-en/service-technology-sap-overview)
 
-**You are:**
+### You are:**
 
 A transformation expert adept with the skills to help clients meet the challenges of digitization. You’re in your element using your know-how to solve clients’ most complex business problems to help their companies do more. You’re as comfortable working in teams and leading projects as you are diving into the details of workstreams and configuring SAP systems. And you’re up for traveling regularly to client sites.
 
-**Job Description**
+### Job Description
 
 As a Manager, you'll work as part of a team of problem solvers, helping to solve complex business issues from strategy to execution. Professional skills and responsibilities for this management level include but are not limited to:
 
@@ -47,7 +43,7 @@ As a Manager, you'll work as part of a team of problem solvers, helping to solve
 
 
 
-**Job Qualifications**
+### Job Qualifications
 
 *   6 years of minimum experience
 
@@ -74,33 +70,6 @@ As a Manager, you'll work as part of a team of problem solvers, helping to solve
 *   Providing candid, meaningful feedback in a timely manner and keeping leadership informed of progress and issues.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[Apply Here]](https://accenture.wd3.myworkdayjobs.com/AccentureCareers/job/Alberta---Edmonton/SAP-Integration-Architect-Manager_R00040970-1/apply)
+[Apply Here](https://accenture.wd3.myworkdayjobs.com/AccentureCareers/job/Alberta---Edmonton/SAP-Integration-Architect-Manager_R00040970-1/apply)
 
 
