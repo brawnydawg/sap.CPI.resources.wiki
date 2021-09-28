@@ -7,7 +7,7 @@
 ## A typical resume of a SAP CPI Integration Architect
 * [https://www.hireitpeople.com/resume-database/71-sap-resumes/138214-sap-hci-cpi-consultant-resume](https://www.hireitpeople.com/resume-database/71-sap-resumes/138214-sap-hci-cpi-consultant-resume)
 
-## A Sample Job Posting Taken from Accenture
-* 
+## Sample Job Postings
+* [Sample Job Posting from Accenture](A-Sample-Job-Posting---Taken-from-Accenture)
 
 
