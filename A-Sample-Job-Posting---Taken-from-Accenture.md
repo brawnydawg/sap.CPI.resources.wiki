@@ -14,7 +14,7 @@ Accenture’s SAP practice, and we bring the New to life using design thinking, 
 
 A transformation expert adept with the skills to help clients meet the challenges of digitization. You’re in your element using your know-how to solve clients’ most complex business problems to help their companies do more. You’re as comfortable working in teams and leading projects as you are diving into the details of workstreams and configuring SAP systems. And you’re up for traveling regularly to client sites.
 
-**Job Description-**
+**Job Description**
 
 As a Manager, you'll work as part of a team of problem solvers, helping to solve complex business issues from strategy to execution. Professional skills and responsibilities for this management level include but are not limited to:
 
@@ -83,36 +83,6 @@ As a Manager, you'll work as part of a team of problem solvers, helping to solve
 
 
 
-Equal Employment Opportunity Statement, Requesting an Accommodation, and Other Employment Statements
-
-
-
-
-
-
-
-
-
-
-
-
-_**Equal Employment Opportunity Statement**_
-
-_All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by federal, state, or local law._
-
-_Accenture is committed to providing veteran employment opportunities to our service men and women._
-
-_**Requesting An Accommodation**_
-
-_Accenture is committed to providing equal employment opportunities for persons with disabilities or religious observances, including reasonable accommodation when needed. If you are hired by Accenture and require accommodation to perform the essential functions of your role, you will be asked to participate in our reasonable accommodation process. Accommodations made to facilitate the recruiting process are not a guarantee of future or continued accommodations once hired._
-
-_If you would like to be considered for employment opportunities with Accenture and have accommodation needs such as for a disability or religious observance, please call us toll free at 1 (877) 889-9009 or send us an [email](/ca-en/contact-us)._
-
-_**Other Employment Statements**_
-
-_Job candidates will not be obligated to disclose sealed or expunged records of conviction or arrest as part of the hiring process._
-
-_The Company will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. Additionally, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the Company's legal duty to furnish information._
 
 
 
@@ -131,6 +101,6 @@ _The Company will not discharge or in any other manner discriminate against empl
 
 
 
-[]](https://accenture.wd3.myworkdayjobs.com/AccentureCareers/job/Alberta---Edmonton/SAP-Integration-Architect-Manager_R00040970-1/apply)
+[Apply Here]](https://accenture.wd3.myworkdayjobs.com/AccentureCareers/job/Alberta---Edmonton/SAP-Integration-Architect-Manager_R00040970-1/apply)
 
 
