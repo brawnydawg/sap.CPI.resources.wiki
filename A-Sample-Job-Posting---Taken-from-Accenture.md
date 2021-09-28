@@ -6,7 +6,7 @@
 
 Accenture’s SAP practice, and we bring the New to life using design thinking, agile development methodologies, and the latest smart tech like IoT, automation, and AI. We even built myConcerto, a mix of SAP and Accenture that helps lead our clients to big wins. Ready to learn as much as you can? We train our people on "new" SAP like SAP Leonardo, S/4HANA and Cloud, and we offer classes and support through our 50,000+ member community. It’s also nice to know our hard work doesn’t go unrecognized. We’ve got over 70 SAP awards—more than any other partner—and we’re the leading business partner for SAP SuccessFactors, SAP Ariba, SAP Hybris, SAP FieldGlass, SAP Concur, and more. [Visit us here to find out more about Accenture's SAP practice.](https://www.accenture.com/ca-en/service-technology-sap-overview)
 
-### You are:**
+### You are:
 
 A transformation expert adept with the skills to help clients meet the challenges of digitization. You’re in your element using your know-how to solve clients’ most complex business problems to help their companies do more. You’re as comfortable working in teams and leading projects as you are diving into the details of workstreams and configuring SAP systems. And you’re up for traveling regularly to client sites.
 
