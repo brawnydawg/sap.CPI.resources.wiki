@@ -43,30 +43,11 @@ As a Manager, you'll work as part of a team of problem solvers, helping to solve
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-* * *
-
-* * *
-
-
-
-
-
 ## Qualifications
 
 
 
-**Job Qualifications-                **
+**Job Qualifications**
 
 *   6 years of minimum experience
 
@@ -104,9 +85,6 @@ As a Manager, you'll work as part of a team of problem solvers, helping to solve
 
 Equal Employment Opportunity Statement, Requesting an Accommodation, and Other Employment Statements
 
-
-
-](#a3cc7d3c-5f47-497d-9a31-0384e5e444a5)
 
 
 
